@@ -25,6 +25,7 @@ rustPlatform.buildRustPackage rec {
   };
 
   nativeBuildInputs = [ installShellFiles pkg-config ];
+  nativeCheckInputs = [ pkgs.git ];
   buildInputs = [ pkgs.zstd ];
 
   postInstall = ''

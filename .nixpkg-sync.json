@@ -1,11 +1,11 @@
 {
-  "kind": "npm",
-  "upstream": "@os-eco/mulch-cli",
+  "kind": "git-head",
+  "upstream": "https://github.com/RogerNavelsaker/mulch.git",
   "tag_regex": "^v[0-9]+\\.[0-9]+\\.[0-9]+$",
   "tag_prefix": "v",
-  "version_file": "nix/package-manifest.json",
+  "version_file": "nix/package.nix",
   "version_jq": ".package.version",
-  "version_grep": "",
+  "version_grep": "rev = \"([0-9a-f]+)\"",
   "pinned_paths": [],
   "sync_script": "",
   "bun_lock": true

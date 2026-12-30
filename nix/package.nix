@@ -8,19 +8,19 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "mulch";
-  version = "0.1.0-9f04a38d";
+  version = "0.1.0-2cc1c186";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "mulch";
-    rev = "9f04a38dd789d015ebd75f53a4bd52f4bbaab095";
-    hash = "sha256-p/QRUbto+ZpohotBGeMLhrBF/0gBMkjKJzOGqSYb71U=";
+    rev = "2cc1c18631f5fada9e0cc93951a19b4af471a7d2";
+    hash = "sha256-Tx1iRh/k8lPuRc7FedjubfYUgeB7oUVBySv+MDOTm0U=";
   };
 
   cargoLock = {
     lockFile = "${src}/Cargo.lock";
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-iX8CoDtyl94+D9LRquoqvUvVm8HzI/0nXltDaSJVNyo=";
+      "rhizome-0.1.0" = "sha256-Cv6e01hy2xXwmja+JpKKeTEuHseG6DnguTrIMGAKiyI=";
     };
   };
 

@@ -17,4 +17,5 @@ Local Seeds task: `nixpkg-mulch-66ee15`.
 
 - Record exact source verified SHA, shared Rhizome SHA, package commit/revision, `cargoHash`/`outputHashes`, and lockfile updates.
 - Verify global spec provenance, plan-token and `--stats` behavior, plus applicable sandbox and non-root Turso acceptance evidence.
-- Record the reproducible per-package Nix build command and result, and channel propagation evidence.
+- After both gates pass, run `nix build .#default --no-link --print-out-paths` from the nixpkg-mulch repository root. Success requires exit 0 and the built output store path; record the exact result.
+- Record channel propagation evidence.

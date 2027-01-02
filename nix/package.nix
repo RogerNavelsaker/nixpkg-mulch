@@ -8,13 +8,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "mulch";
-  version = "0.1.0-cf673716";
+  version = "0.1.0-47fffe96";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "mulch";
-    rev = "cf673716853b38f2f65dd4c0e54f75fecf6b988c";
-    hash = "sha256-1ITCewyd46GEDqtpEWTqRcyCGYH70t+ypopZ4b6tTJY=";
+    rev = "47fffe963a8058d87b0a1b5db6bfc7bd55998f5e";
+    hash = "sha256-ftK/IawlChbSuC6vsrPNALasQ1BJOWMq1ZeuEfLuicY=";
   };
 
   cargoLock = {
